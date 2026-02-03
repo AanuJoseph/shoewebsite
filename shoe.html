@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stunning Shoe Website</title>
+    <!-- css link -->
+    <link rel="stylesheet" href="style.css">
+    <!-- google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <!-- font awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+</head>
+
+<body>
+    <header>
+        <div class="header-left">
+            <img src="/image/nike-256.png" alt="" class="logo">
+        </div>
+        <div class="header-right">
+            <!-- search -->
+            <div class="search-box">
+                <input type="text" placeholder="Search">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+            <!-- icons -->
+            <div class="nav-icons">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <i class="fa-solid fa-user"></i>
+                <i class="fa-solid fa-bars" id="nav-toggle"></i>
+            </div>
+        </div>
+    </header>
+
+
+    <div class="fade">
+
+        <!-- menu -->
+        <div class="nav-menu" id="nav-menu">
+            <i class="fa-solid fa-xmark close-icon" id="nav-close"></i>
+            <ul class="nav-list">
+                <li><a href="#" class="nav-link">HOME</a></li>
+                <li><a href="#" class="nav-link">ABOUT</a></li>
+                <li><a href="#" class="nav-link">PRODUCT</a></li>
+                <li><a href="#" class="nav-link">CONTACT US</a></li>
+                <li><a href="#" class="nav-link">SHOP</a></li>
+            </ul>
+
+        </div>
+        <!-- HERO SECTION -->
+
+        <section class="hero">
+            <div class="hero-text">
+                <h1>NIKE</h1>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Accusantium magnam assumenda adipisci
+                    accusamus
+                    fugit, dolorum culpa tenetur tempore magni laudantium quibusdam delectus, neque, officia eum alias
+                    est
+                    aliquid harum natus.</p>
+                <h5>$199.99</h5>
+                <button class="btn">
+                    <span class="btn-text-one">Add to cart</span>
+                    <span class="btn-text-two">Great!</span>
+                </button>
+                <div class="social-icons">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div class="circle-container">
+                <img class="main-image" src="/image/nike2.webp" id="hero-image" alt="images">
+                <div class="thumbnail thumb1" onclick="changeImage('/image/nike1.webp')"><img src="/image/nike1.webp"
+                        alt=""></div>
+                <div class="thumbnail thumb2" onclick="changeImage('/image/nike4.webp')"><img src="/image/nike4.webp"
+                        alt=""></div>
+                <div class="thumbnail thumb3" onclick="changeImage('/image/nike3.webp')"><img src="/image/nike3.webp"
+                        alt=""></div>
+                <i class="fa-solid fa-arrow-left arrow-left" onclick="prevImage()"></i>
+                <i class="fa-solid fa-arrow-right arrow-right" onclick="nextImage()"></i>
+            </div>
+        </section>
+
+    </div>
+
+
+    <script src="shoe.js"></script>
+
+</body>
+
+<!-- <i class="fa-brands fa-facebook"></i> -->
+
+</html>
